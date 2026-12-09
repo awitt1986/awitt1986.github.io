@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Annalyse Crane: AI, data and cybersecurity</title>
-<meta name="description" content="Annalyse Crane, AI & Data Technology student at Mississippi Gulf Coast Community College. Projects, certifications and the 2027 roadmap.">
+<meta name="description" content="Annalyse Crane, AI & Data Technology student at Mississippi Gulf Coast Community College (May 2027). Projects, notebooks, screenshots, coursework, credentials and the 2027 roadmap.">
+<meta property="og:title" content="Annalyse Crane: AI, data and cybersecurity">
+<meta property="og:description" content="Projects, notebooks, coursework and credentials. Open to Summer 2027 internships in AI, data and cybersecurity.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -25,53 +27,107 @@
   html { scroll-behavior: smooth; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
   body { margin: 0; background: var(--oyster); color: var(--ink); font: 400 1.0625rem/1.7 var(--body); }
+  img { max-width: 100%; display: block; }
   a { color: var(--marsh); text-underline-offset: 3px; }
   a:hover { color: var(--gulf); }
   :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
-  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
-  .measure { max-width: 40rem; }
+  .wrap { max-width: 70rem; margin: 0 auto; padding: 0 1.5rem; }
+  .measure { max-width: 42rem; }
   nav { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--oyster) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
-  nav .wrap { display: flex; gap: 1.5rem; align-items: center; height: 3.5rem; font: 600 .95rem var(--display); }
+  nav .wrap { display: flex; gap: 1.25rem; align-items: center; height: 3.5rem; font: 600 .95rem var(--display); overflow-x: auto; white-space: nowrap; }
   nav .me { margin-right: auto; color: var(--gulf); text-decoration: none; }
   nav a:not(.me) { color: var(--muted); text-decoration: none; }
   nav a:not(.me):hover { color: var(--gulf); }
-  @media (max-width: 40rem) { nav a.hide-sm { display: none; } }
+  @media (max-width: 46rem) { nav a.hide-sm { display: none; } }
   header.hero { background: var(--gulf); color: var(--oyster); padding: 5rem 0 0; overflow: hidden; }
-  .hero h1 { font: 800 clamp(2.6rem, 7vw, 5.4rem)/0.98 var(--display); letter-spacing: -0.02em; margin: 0 0 1.5rem; max-width: 14ch; }
-  .hero p.lede { font-size: 1.25rem; line-height: 1.6; max-width: 36rem; color: var(--foam); margin: 0 0 2rem; }
-  .hero .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 3.5rem; }
+  .hero h1 { font: 800 clamp(2.5rem, 6.5vw, 5.2rem)/0.98 var(--display); letter-spacing: -0.02em; margin: 0 0 1.5rem; max-width: 15ch; }
+  .hero p.lede { font-size: 1.25rem; line-height: 1.6; max-width: 38rem; color: var(--foam); margin: 0 0 2rem; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 2.75rem; }
   .btn { display: inline-block; padding: .75rem 1.25rem; border-radius: 999px; font: 600 1rem var(--display); text-decoration: none; }
   .btn.primary { background: var(--gold); color: var(--ink); }
   .btn.primary:hover { background: #f0c55a; color: var(--ink); }
   .btn.ghost { color: var(--oyster); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--oyster) 45%, transparent); }
   .btn.ghost:hover { color: var(--oyster); box-shadow: inset 0 0 0 2px var(--oyster); }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 1rem; margin: 0 0 3rem; padding: 0; list-style: none; font-family: var(--display); }
+  .stats li { border-top: 2px solid color-mix(in srgb, var(--gold) 80%, transparent); padding-top: .6rem; }
+  .stats b { display: block; font-size: 2rem; line-height: 1.1; color: var(--gold); }
+  .stats span { color: var(--foam); font-size: .95rem; }
   .tide { display: block; width: 100%; height: 90px; }
   .tide path.w1 { fill: var(--marsh); opacity: .55; }
   .tide path.w2 { fill: var(--oyster); }
   section { padding: 4.5rem 0; }
+  section.tint { background: var(--foam); }
   h2 { font: 800 clamp(1.8rem, 4vw, 2.6rem)/1.1 var(--display); color: var(--gulf); margin: 0 0 1rem; letter-spacing: -0.01em; }
   h3 { font: 600 1.3rem/1.25 var(--display); margin: 0; color: var(--ink); }
   .intro { color: var(--muted); margin: 0 0 2.5rem; }
   .about-grid { display: grid; gap: 2.5rem; grid-template-columns: 1.4fr 1fr; align-items: start; }
   @media (max-width: 52rem) { .about-grid { grid-template-columns: 1fr; } }
-  .facts { border-left: 4px solid var(--gold); padding: .25rem 0 .25rem 1.25rem; font-family: var(--display); }
+  .facts { border-left: 4px solid var(--gold); padding: .25rem 0 .25rem 1.25rem; font-family: var(--display); margin: 0; }
   .facts dt { font-weight: 600; color: var(--gulf); }
   .facts dd { margin: 0 0 1rem; color: var(--muted); }
+
+  /* Education */
+  .edu-head { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin-bottom: 2.5rem; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1.25rem 1.4rem; }
+  .card h3 { font-size: 1.1rem; color: var(--gulf); margin-bottom: .35rem; }
+  .card p { margin: 0; color: var(--muted); font-size: 1rem; }
+  .pill { display: inline-block; font: 600 .8rem var(--display); padding: .1rem .55rem; border-radius: 999px; background: var(--marsh); color: #fff; margin-bottom: .5rem; }
+  .pill.next { background: var(--gold); color: var(--ink); }
+  .courses { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .courses h3 { font-size: 1.05rem; color: var(--gulf); padding-bottom: .4rem; border-bottom: 2px solid var(--gulf); margin-bottom: .5rem; }
+  .courses ul { list-style: none; margin: 0; padding: 0; }
+  .courses li { padding: .35rem 0; border-bottom: 1px solid var(--line); font-size: 1rem; }
+  .courses code { font: 600 .82rem var(--display); color: var(--marsh); margin-right: .35rem; }
+  .courses .soon { color: var(--muted); font-style: italic; }
+
+  /* Projects */
   .projects { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--gulf); }
-  .project { display: grid; grid-template-columns: 1fr 13rem; gap: 1rem 2rem; padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
+  .project { display: grid; grid-template-columns: 1fr 14rem; gap: 1rem 2rem; padding: 1.9rem 0; border-bottom: 1px solid var(--line); }
   @media (max-width: 46rem) { .project { grid-template-columns: 1fr; } }
-  .project p { margin: .5rem 0 .75rem; max-width: 42rem; }
+  .project p { margin: .5rem 0 .75rem; max-width: 44rem; }
+  .project ul.points { margin: .25rem 0 .9rem; padding-left: 1.2rem; max-width: 44rem; }
+  .project ul.points li { margin: .2rem 0; }
   .tags { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0; list-style: none; }
   .tags li { font: 400 .85rem var(--display); background: var(--foam); color: var(--gulf); padding: .15rem .6rem; border-radius: 4px; }
   .links { font-family: var(--display); font-size: .95rem; display: flex; flex-direction: column; gap: .35rem; }
   .status { font-weight: 600; color: var(--marsh); }
   .status.private { color: var(--muted); font-weight: 400; }
+
+  /* Notebooks */
+  .nb-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+  .nb { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1.2rem 1.3rem; display: flex; flex-direction: column; gap: .4rem; }
+  .nb small { font: 600 .8rem var(--display); color: var(--marsh); text-transform: uppercase; letter-spacing: .04em; }
+  .nb h3 { font-size: 1.1rem; }
+  .nb p { margin: 0; color: var(--muted); font-size: .98rem; flex: 1; }
+  .nb a, .nb .req { font: 600 .95rem var(--display); margin-top: .4rem; }
+  .nb .req { color: var(--muted); font-weight: 400; }
+
+  /* Gallery */
+  .gallery-group { margin-bottom: 3rem; }
+  .gallery-group h3 { color: var(--gulf); margin-bottom: .35rem; }
+  .gallery-group > p { color: var(--muted); margin: 0 0 1.25rem; max-width: 44rem; }
+  .gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+  .gallery figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .gallery a.shot { display: block; aspect-ratio: 16 / 10; background: var(--foam) center/cover no-repeat; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .gallery figcaption { padding: .6rem .8rem; font: 400 .9rem/1.4 var(--display); color: var(--muted); }
+  .gallery figcaption b { color: var(--ink); font-weight: 600; display: block; }
+  .gallery figure.missing a.shot { display: flex; align-items: center; justify-content: center; text-decoration: none; font: 600 .95rem var(--display); color: var(--marsh); }
+  .gallery figure.missing a.shot::after { content: "Open screenshot \2197"; }
+  .videos { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+  .videos a { font: 600 .95rem var(--display); background: var(--gulf); color: var(--oyster); text-decoration: none; padding: .55rem 1rem; border-radius: 999px; }
+  .videos a:hover { background: var(--marsh); color: #fff; }
+
+  /* Credentials */
   .cred-cols { display: grid; gap: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
   .cred-cols h3 { font-size: 1.1rem; color: var(--gulf); padding-bottom: .5rem; border-bottom: 2px solid var(--gulf); margin-bottom: .75rem; }
   .cred-cols ul { list-style: none; padding: 0; margin: 0; }
   .cred-cols li { padding: .45rem 0; border-bottom: 1px solid var(--line); }
   .cred-cols li small { display: block; color: var(--muted); font-family: var(--display); font-size: .85rem; }
-  .roadmap { background: var(--foam); }
+  .community { margin-top: 2.5rem; }
+  .community h3 { font-size: 1.1rem; color: var(--gulf); margin-bottom: .75rem; }
+
+  /* Journey / roadmap */
   .route { list-style: none; margin: 0; padding: 0; position: relative; }
   .route::before { content: ""; position: absolute; left: .55rem; top: .5rem; bottom: .5rem; width: 3px; background: var(--marsh); border-radius: 2px; }
   .route li { position: relative; padding: 0 0 1.6rem 2.5rem; }
@@ -81,6 +137,14 @@
   .route time { font: 600 .95rem var(--display); color: var(--marsh); display: block; }
   .route strong { font: 600 1.15rem var(--display); color: var(--ink); }
   .route span { color: var(--muted); display: block; }
+  .two-col { display: grid; gap: 3rem; grid-template-columns: 1fr 1fr; }
+  @media (max-width: 52rem) { .two-col { grid-template-columns: 1fr; } }
+  .grow { counter-reset: g; list-style: none; padding: 0; margin: 0; }
+  .grow li { counter-increment: g; position: relative; padding: 0 0 1.1rem 2.6rem; }
+  .grow li::before { content: counter(g); position: absolute; left: 0; top: .05rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--gulf); color: var(--gold); font: 800 .95rem/1.8rem var(--display); text-align: center; }
+  .grow strong { font-family: var(--display); color: var(--ink); }
+  .grow span { display: block; color: var(--muted); }
+
   .skills { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
   .skills h3 { font-size: 1.05rem; color: var(--marsh); margin-bottom: .25rem; }
   .skills p { margin: 0; color: var(--muted); }
@@ -88,7 +152,7 @@
   footer h2 { color: var(--oyster); }
   footer a { color: var(--gold); }
   footer a:hover { color: #f0c55a; }
-  footer p { max-width: 38rem; }
+  footer p { max-width: 40rem; }
   .fine { margin-top: 2.5rem; font-size: .85rem; color: color-mix(in srgb, var(--foam) 70%, transparent); }
 </style>
 </head>
@@ -97,9 +161,12 @@
 <nav aria-label="Main">
   <div class="wrap">
     <a class="me" href="#top">Annalyse Crane</a>
+    <a href="#education">Education</a>
     <a href="#projects">Projects</a>
+    <a href="#notebooks" class="hide-sm">Notebooks</a>
+    <a href="#gallery" class="hide-sm">Screenshots</a>
     <a href="#credentials" class="hide-sm">Credentials</a>
-    <a href="#roadmap" class="hide-sm">Roadmap</a>
+    <a href="#growth" class="hide-sm">Growth</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -107,11 +174,19 @@
 <header class="hero" id="top">
   <div class="wrap">
     <h1>I build AI and security tools that keep people's work from getting lost.</h1>
-    <p class="lede">I'm an AI &amp; Data Technology student at Mississippi Gulf Coast Community College, with a cybersecurity minor. I returned to college as a mother and grandmother, and I'm building a career protecting people and the systems they depend on.</p>
+    <p class="lede">I'm an AI &amp; Data Technology student at Mississippi Gulf Coast Community College with a cybersecurity minor, graduating May 2027. I returned to college as a mother and grandmother, and I'm building a career protecting people and the systems they depend on.</p>
     <div class="actions">
       <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="#notebooks">Open my notebooks</a>
       <a class="btn ghost" href="https://github.com/awitt1986">GitHub profile</a>
     </div>
+    <ul class="stats" aria-label="At a glance">
+      <li><b>3.61</b><span>MGCCC GPA</span></li>
+      <li><b>4</b><span>certification exams passed</span></li>
+      <li><b>10+</b><span>certificates and badges</span></li>
+      <li><b>55</b><span>automated tests passing in AnnalyseOS</span></li>
+      <li><b>May 2027</b><span>AAS graduation</span></li>
+    </ul>
   </div>
   <svg class="tide" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
     <path class="w1" d="M0 40 C 180 10, 360 70, 540 42 S 900 8, 1080 40 S 1320 70, 1440 36 L1440 90 L0 90 Z"/>
@@ -126,42 +201,109 @@
         <h2>About me</h2>
         <p>My work sits where AI, data and security meet. I like projects that do something real: triaging suspicious commands, explaining a fraud model's decisions, or helping a student pick up where they left off after time away.</p>
         <p>The idea behind most of what I build is <strong>AnnalyseOS</strong>, a continuity system that keeps memory and context across interruptions, so people can resume work instead of starting over. It focuses on recognition and support, not punishment.</p>
-        <p>I learn by building, and I write up everything I build, including what broke and how I fixed it.</p>
+        <p>I learn by building, and I write up everything I build, including what broke and how I fixed it. Every number on this page comes from a test I ran.</p>
       </div>
       <dl class="facts">
-        <dt>School</dt><dd>Mississippi Gulf Coast Community College, AAS in AI &amp; Data Technology, May 2027</dd>
-        <dt>Focus</dt><dd>Cybersecurity, cloud security, applied AI</dd>
-        <dt>Community</dt><dd>WiCyS Google Cybersecurity Cohort, CodePath alum</dd>
-        <dt>Based in</dt><dd>Gulfport, Mississippi; open to remote work</dd>
+        <dt>School</dt><dd>Mississippi Gulf Coast Community College, AAS in AI &amp; Data Technology (Cybersecurity minor), May 2027</dd>
+        <dt>Next</dt><dd>Bachelor of Applied Science in Management Information Systems, Mississippi University for Women, starting Fall 2027 (online)</dd>
+        <dt>Focus</dt><dd>Applied AI, AI security and governance, cloud security, data analytics</dd>
+        <dt>Community</dt><dd>WiCyS member, CodePath alum, Just Hacking Training cohorts, Mississippi AI Network labs</dd>
+        <dt>Looking for</dt><dd>Summer 2027 internships and entry-level roles; remote or Mississippi Gulf Coast</dd>
       </dl>
     </div>
   </section>
 
-  <section id="projects" style="padding-top:0">
+  <section id="education" class="tint">
+    <div class="wrap">
+      <h2>Education</h2>
+      <p class="intro measure">Where I am in school right now, and the courses behind my projects.</p>
+      <div class="edu-head">
+        <div class="card"><span class="pill">Fall 2026 complete</span><h3>AAS, AI &amp; Data Technology</h3><p>Mississippi Gulf Coast Community College, Harrison County campus. Cybersecurity minor. MGCCC GPA 3.61.</p></div>
+        <div class="card"><span class="pill next">Spring 2027</span><h3>Final semester</h3><p>Azure, IT Foundations, Natural Language Processing, AI for Computer Vision, and a supervised work placement. Graduating May 2027.</p></div>
+        <div class="card"><span class="pill">Honors</span><h3>Recognition</h3><p>Vice President's List (Summer 2026). MGCCC Impact Scholarship recipient (Fall 2026).</p></div>
+        <div class="card"><span class="pill next">Fall 2027</span><h3>Transfer plan</h3><p>Bachelor of Applied Science, Management Information Systems concentration, Mississippi University for Women (online).</p></div>
+      </div>
+
+      <div class="courses">
+        <div>
+          <h3>AI and machine learning</h3>
+          <ul>
+            <li><code>IST 2293</code>Introduction to Artificial Intelligence</li>
+            <li><code>IST 2563</code>Introduction to Machine Learning</li>
+            <li class="soon"><code>IST 2283</code>Natural Language Processing (Spring 2027)</li>
+            <li class="soon"><code>IST 2653</code>AI for Computer Vision (Spring 2027)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Data and programming</h3>
+          <ul>
+            <li><code>IST 1723</code>Programming in Python</li>
+            <li><code>CSC 2134</code>Programming I with C++</li>
+            <li><code>IST 1513</code>SQL Programming</li>
+            <li><code>IST 1744</code>SAS Programming</li>
+            <li><code>IST 2734</code>Data Visualization</li>
+            <li><code>IST 1733</code>Data Analysis Using Excel</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Cloud, networks and security</h3>
+          <ul>
+            <li><code>IST 1143</code>Principles of Cloud Security</li>
+            <li><code>IST 2154</code>Introduction to Cloud Computing</li>
+            <li><code>IST 1244</code>Network Administration Using Windows</li>
+            <li><code>IST 1344</code>IoT Fundamentals (Arduino, sensors)</li>
+            <li class="soon"><code>IST 2144</code>Microsoft Azure Fundamentals (Spring 2027)</li>
+            <li class="soon"><code>IST 1124</code>IT Foundations (Spring 2027)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Work experience</h3>
+          <ul>
+            <li><code>IST 2911</code>Supervised Work Experience: governance evaluation of NVIDIA NemoClaw, mapping an AI agent's controls to governance concepts</li>
+            <li><code>CSC 1123</code>Computer Applications I</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
     <div class="wrap">
       <h2>Projects</h2>
-      <p class="intro measure">Each project links to live work or public code where it's ready. Some repositories stay private while courses are in session; I'm happy to walk through them.</p>
+      <p class="intro measure">Each project links to live work, public code or a notebook where it's ready. Some repositories stay private while courses are in session; I'm happy to walk through them.</p>
       <ul class="projects">
         <li class="project">
           <div>
             <h3>AnnalyseOS for MGCCC students</h3>
-            <p>A private, local AI continuity assistant that combines my machine learning, SQL, data visualization, LLM lab, security and web work into one tool for students.</p>
-            <ul class="tags"><li>Python</li><li>LLMs</li><li>RAG</li><li>Data</li></ul>
+            <p>A private, local AI assistant that helps a community college student catch up after time away, plan a pathway, write clear handoffs and triage security alerts. Every feature comes from a notebook, lab or project I built in class.</p>
+            <ul class="points">
+              <li>Seven modules, including a catch-up coach, grounded portfolio Q&amp;A that refuses when it has no facts, and a PowerShell triage module with analyst personas</li>
+              <li>Smart Router (TF-IDF + logistic regression): <strong>71.7%</strong> accuracy in 5-fold cross-validation across 5 classes (chance is 20%)</li>
+              <li>Privacy Guard blocks sensitive data before it reaches the model; the model runs locally (Llama 3.2 3B via Ollama)</li>
+              <li><strong>55 automated tests</strong> passing, including regression tests for bugs I found and fixed</li>
+              <li>Governance controls map: least privilege, human-in-the-loop, audit log without message text</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>LangChain</li><li>Ollama</li><li>RAG</li><li>scikit-learn</li><li>SQLite</li><li>Gradio</li><li>pytest</li></ul>
           </div>
-          <div class="links"><span class="status">Public code</span><a href="https://github.com/awitt1986/annalyseos-mgccc">View repository</a></div>
+          <div class="links"><span class="status">Public code</span><a href="https://github.com/awitt1986/annalyseos-mgccc">View repository</a><a href="https://colab.research.google.com/drive/1pDwS252EdNvnSjHQNidqawn9wNeUpUgN">Run it in Colab</a></div>
         </li>
         <li class="project">
           <div>
             <h3>Cyber Defense Meetup website</h3>
-            <p>An event site for a beginner-friendly cybersecurity meetup, built in CodePath's Intro to Web Development. Semantic HTML, a responsive layout, dark mode, reduce-motion support, and RSVP validation that flags bad input before it goes through.</p>
+            <p>An event site for a beginner-friendly cybersecurity meetup, built in CodePath's Intro to Web Development (Certificate of Achievement with Honors).</p>
+            <ul class="points">
+              <li>Semantic HTML and a responsive layout with Flexbox and a media query</li>
+              <li>JavaScript dark mode toggle, scroll animations and a Reduce Motion option for accessibility</li>
+              <li>RSVP form validation that flags bad input in red; valid RSVPs get a personal confirmation and join a live guest list</li>
+            </ul>
             <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Accessibility</li></ul>
           </div>
-          <div class="links"><span class="status">Live</span><a href="https://falling-indigo-watch-340.vscodeedu.app">Visit the site</a><a href="https://vscodeedu.com/4b0W8W0fIYyj3RsUuo9f">View the code</a></div>
+          <div class="links"><span class="status">Live</span><a href="https://falling-indigo-watch-340.vscodeedu.app">Visit the site</a><a href="https://vscodeedu.com/4b0W8W0fIYyj3RsUuo9f">View the code</a><a href="#gallery">See screenshots</a></div>
         </li>
         <li class="project">
           <div>
             <h3>LLM vs. classic ML for PowerShell triage</h3>
-            <p>A defensive AI experiment: can a zero-shot language model sort malicious from benign PowerShell command lines as well as a classical machine learning baseline?</p>
+            <p>A defensive AI experiment: can a zero-shot language model sort malicious from benign PowerShell command lines as well as a classical machine learning baseline? The baseline classifier (character 2–5-gram TF-IDF with balanced logistic regression) now powers the Sentinel module in AnnalyseOS.</p>
             <ul class="tags"><li>Python</li><li>Security</li><li>Machine learning</li><li>LLM evaluation</li></ul>
           </div>
           <div class="links"><span class="status private">Code on request</span></div>
@@ -169,16 +311,16 @@
         <li class="project">
           <div>
             <h3>Fraud alert triage engine</h3>
-            <p>A fraud detection model with SHAP explanations of each decision and a Power BI view, so an analyst can see why a transaction was flagged.</p>
-            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>SHAP</li><li>Power BI</li></ul>
+            <p>Ranks transactions by fraud risk, sorts them into work queues and explains every alert in plain language, with SHAP explanations and governance aligned to the NIST AI Risk Management Framework.</p>
+            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>SHAP</li><li>Power BI</li><li>NIST AI RMF</li></ul>
           </div>
           <div class="links"><span class="status private">Code on request</span></div>
         </li>
         <li class="project">
           <div>
             <h3>Security persona toolkit</h3>
-            <p>Reusable analyst personas for threat hunting, incident response, detection engineering and cross-SIEM correlation across Splunk and Azure Data Explorer.</p>
-            <ul class="tags"><li>SIEM</li><li>Incident response</li><li>Prompt design</li></ul>
+            <p>Reusable analyst personas for threat hunting, incident response, detection engineering and cross-SIEM correlation across Splunk and Azure Data Explorer (KQL). Built during Just Hacking Training.</p>
+            <ul class="tags"><li>SIEM</li><li>Splunk</li><li>KQL</li><li>Incident response</li><li>Prompt design</li></ul>
           </div>
           <div class="links"><span class="status private">Code on request</span></div>
         </li>
@@ -200,17 +342,80 @@
         </li>
         <li class="project">
           <div>
-            <h3>MAIN AI lab series</h3>
-            <p>Hands-on labs with Mississippi AI Network: a LangChain chat app, guardrails, an LLM-built wiki and vector search retrieval.</p>
-            <ul class="tags"><li>LangChain</li><li>Vector search</li><li>Colab</li></ul>
+            <h3>More coursework builds</h3>
+            <ul class="points">
+              <li><strong>NLP translation and summarization pipeline</strong> (Intro to AI): Hugging Face Transformers with GPT-2, Helsinki-NLP and DistilBART</li>
+              <li><strong>Virality prediction model:</strong> classification pipeline on a ~39,000-row social media dataset in Orange Data Mining</li>
+              <li><strong>Warehouse inventory system</strong> (C++): command-line inventory engine with bubble sort and binary search</li>
+              <li><strong>IoT prototypes</strong> (IST 1344): Arduino sensors and LED control</li>
+              <li><strong>Hybrid cloud report:</strong> multi-cloud infrastructure analysis visualized with Matplotlib and RAWGraphs</li>
+            </ul>
+            <ul class="tags"><li>Hugging Face</li><li>Orange</li><li>C++</li><li>Arduino</li><li>Matplotlib</li></ul>
           </div>
-          <div class="links"><span class="status private">Coursework</span></div>
+          <div class="links"><span class="status private">Available on request</span></div>
         </li>
       </ul>
     </div>
   </section>
 
-  <section id="credentials" style="padding-top:0">
+  <section id="notebooks" class="tint">
+    <div class="wrap">
+      <h2>Notebooks</h2>
+      <p class="intro measure">The Colab notebooks behind my labs and projects. Open one to see the code, the outputs and my notes on what I found.</p>
+      <div class="nb-grid">
+        <article class="nb"><small>Project</small><h3>AnnalyseOS, full build</h3><p>Self-contained notebook that installs and launches the whole assistant on a free GPU.</p><a href="https://colab.research.google.com/drive/1pDwS252EdNvnSjHQNidqawn9wNeUpUgN">Open in Colab ↗</a></article>
+        <article class="nb"><small>Project</small><h3>AnnalyseOS MGCCC assistant</h3><p>The student-facing version with catch-up planning, grounded answers and the privacy guard.</p><a href="https://colab.research.google.com/drive/1-Az7EKsp8PNrLPlsmjOdIMm4AOkk1Fo2">Open in Colab ↗</a></article>
+        <article class="nb"><small>MAIN lab 4</small><h3>Vector RAG</h3><p>Retrieval-augmented generation with embeddings and vector search over documents.</p><a href="https://colab.research.google.com/drive/1m0IOPk2EpcK5mRdHtwLQW4_c4ozqdY4M">Open in Colab ↗</a></article>
+        <article class="nb"><small>MAIN lab 3</small><h3>LLM-built wiki</h3><p>A knowledge base written and organized with a large language model.</p><a href="https://colab.research.google.com/drive/1KjIEFm52E2AZ47UGMv6WCsoSrZa0g2ei">Open in Colab ↗</a></article>
+        <article class="nb"><small>MAIN lab 1</small><h3>LangChain chat app</h3><p>A local chat assistant built with LangChain prompt pipelines.</p><a href="https://colab.research.google.com/drive/1V6XPLs18WQXjZCeUDWIRGWdV318KVE9s">Open in Colab ↗</a></article>
+        <article class="nb"><small>IST 2563 · Module 13</small><h3>NLP text classification</h3><p>TF-IDF and logistic regression text classifier; the model behind the AnnalyseOS Smart Router.</p><span class="req">Notebook on request</span></article>
+        <article class="nb"><small>IST 2563 · Module 14</small><h3>Excuse Machine language model</h3><p>My n-gram language model, with a test of how much it copies its training text as context grows.</p><span class="req">Notebook on request</span></article>
+        <article class="nb"><small>IST 2293</small><h3>CNN image classifier</h3><p>Convolutional neural network assignment from Intro to AI.</p><span class="req">Notebook on request</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <p class="intro measure">A look at the work itself. Select any image to open it full size.</p>
+
+      <div class="gallery-group">
+        <h3>Cyber Defense Meetup website</h3>
+        <p>The finished site in light and dark mode, then the code behind the key features.</p>
+        <div class="gallery">
+          <figure><a class="shot" href="https://drive.google.com/file/d/1gSDE7SLS0dMlByuvJN2zKPezH03TfWzU/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1gSDE7SLS0dMlByuvJN2zKPezH03TfWzU&amp;sz=w1000" alt="Cyber Defense Meetup home page hero" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Home page</b>Hero and call to action</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1_urIfjBeG8MEVklLxId9-bYo4qmr6WBs/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1_urIfjBeG8MEVklLxId9-bYo4qmr6WBs&amp;sz=w1000" alt="Home page in dark mode" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Dark mode</b>Same page with the theme toggled</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1vfxMOzKvTURcsMrG5bypARLHEuOAXfvy/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1vfxMOzKvTURcsMrG5bypARLHEuOAXfvy&amp;sz=w1000" alt="Session cards section" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Cards section</b>Responsive Flexbox layout</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1FYY218ysi032Wa24QKWz-1p17nLnRi_4/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1FYY218ysi032Wa24QKWz-1p17nLnRi_4&amp;sz=w1000" alt="Event schedule section" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Schedule</b>Event schedule section</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/12TQomyjI_d8HBIMLK1hbTd3R4zwUXAIU/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=12TQomyjI_d8HBIMLK1hbTd3R4zwUXAIU&amp;sz=w1000" alt="RSVP form" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>RSVP form</b>Sign-up form</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1Nu4S7P2416bB37Hnnl_QZYg5lDbE7g6c/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1Nu4S7P2416bB37Hnnl_QZYg5lDbE7g6c&amp;sz=w1000" alt="RSVP form showing validation errors in red" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Validation</b>Bad input flagged in red before submit</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1SOWLMZd93Nvjr0UEzfoZTLvv6oSxllHc/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1SOWLMZd93Nvjr0UEzfoZTLvv6oSxllHc&amp;sz=w1000" alt="Personalized RSVP confirmation" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Confirmation</b>Personalized success message</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1hXUhQr2a9PhM97paieRp5c-9ThZmKRoR/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1hXUhQr2a9PhM97paieRp5c-9ThZmKRoR&amp;sz=w1000" alt="Live guest list after an RSVP is added" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Live guest list</b>Valid RSVPs appear instantly</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1g3B11UPtdT7WjIkA7Qc9M20S_tfsaaD1/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1g3B11UPtdT7WjIkA7Qc9M20S_tfsaaD1&amp;sz=w1000" alt="JavaScript form validation code" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Code: form validation</b>JavaScript</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1fdwA10V5ziSJieaK0kWyYdK1GbHK5_pI/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1fdwA10V5ziSJieaK0kWyYdK1GbHK5_pI&amp;sz=w1000" alt="JavaScript dark mode code" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Code: dark mode</b>JavaScript</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1arahXf5fmRGvPYMt0rbZfkuVL8G29afp/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1arahXf5fmRGvPYMt0rbZfkuVL8G29afp&amp;sz=w1000" alt="Scroll reveal animation code" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Code: scroll reveal</b>With Reduce Motion support</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1BaV4zTafuv8YXkwHEGcD_oN0BCN-j9x2/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1BaV4zTafuv8YXkwHEGcD_oN0BCN-j9x2&amp;sz=w1000" alt="CSS layout code" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Code: CSS</b>Flexbox and media query</figcaption></figure>
+        </div>
+        <div class="videos">
+          <a href="https://drive.google.com/file/d/1bYZBjTIz6-ufNoCOo0SHvUtLhJH4D-NY/view">▶ 42-second project video</a>
+          <a href="https://drive.google.com/file/d/1g7tB3AjJxesT2vMX7mAArCyupymfboTE/view">▶ 72-second code walkthrough</a>
+        </div>
+      </div>
+
+      <div class="gallery-group">
+        <h3>Data and certificates</h3>
+        <div class="gallery">
+          <figure><a class="shot" href="https://drive.google.com/file/d/1lAv8puWtj4PfJsW_jNicwnl1HhxBRzz2/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1lAv8puWtj4PfJsW_jNicwnl1HhxBRzz2&amp;sz=w1000" alt="Data visualization dashboard" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Halloween dashboard</b>Data visualization project</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/16Zjn6Zs2mFF-P66rgEKB07UZw1x9smfS/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=16Zjn6Zs2mFF-P66rgEKB07UZw1x9smfS&amp;sz=w1000" alt="Tableau employee attrition dashboard" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Employee attrition dashboard</b>Tableau, Data Visualization (IST 2734)</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1dAMYVcYsYXspbitVDJDhrscL_DnNMn46/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1dAMYVcYsYXspbitVDJDhrscL_DnNMn46&amp;sz=w1000" alt="Google Cybersecurity Certificate" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Google Cybersecurity</b>Professional certificate, Dec 2026</figcaption></figure>
+          <figure><a class="shot" href="https://drive.google.com/file/d/1wXXnXYmtWkRkbRim5BUkR50pW_8Bnk95/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id=1wXXnXYmtWkRkbRim5BUkR50pW_8Bnk95&amp;sz=w1000" alt="Google AI Certificate" onerror="this.closest('figure').classList.add('missing');this.remove()"></a><figcaption><b>Google AI</b>Certificate, Dec 2026</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials" class="tint">
     <div class="wrap">
       <h2>Credentials</h2>
       <p class="intro measure">Exams I've passed, certificates I've earned, and badges along the way.</p>
@@ -227,36 +432,75 @@
         <div>
           <h3>Professional certificates</h3>
           <ul>
-            <li>Google Cybersecurity<small>Dec 2026</small></li>
+            <li>Google Cybersecurity<small>Dec 2026 · WiCyS cohort</small></li>
             <li>Google AI<small>Dec 2026</small></li>
-            <li>IBM Machine Learning with Python<small>Nov 2026</small></li>
+            <li>IBM Machine Learning with Python<small>Nov 2026 · Coursera</small></li>
             <li>CodePath Intro to Web Development, with Honors<small>Fall 2026</small></li>
           </ul>
         </div>
         <div>
           <h3>Badges and courses</h3>
           <ul>
+            <li>Anthropic Academy: AI Fluency: Framework &amp; Foundations<small>Dec 2026</small></li>
+            <li>Anthropic Academy: Claude 101<small>Dec 2026</small></li>
             <li>AWS Academy Graduate: Machine Learning Foundations</li>
-            <li>Anthropic Academy: Claude 101</li>
-            <li>Anthropic Academy: AI Fluency</li>
             <li>Just Hacking Training: AI Cyber Defense Ops</li>
+            <li>Microsoft Excel 365<small>Apr 2026</small></li>
+            <li>Google: Accelerate Your Job Search with AI<small>Coursera</small></li>
           </ul>
+        </div>
+      </div>
+      <div class="community">
+        <h3>Communities and programs</h3>
+        <ul class="tags">
+          <li>Women in CyberSecurity (WiCyS)</li><li>CodePath</li><li>Just Hacking Training: Defense Ops and Malware Analysis</li><li>Mississippi AI Network (MAIN) labs</li><li>Kaggle</li><li>Rewriting the Code</li><li>Google Developer Program</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="growth">
+    <div class="wrap">
+      <h2>My growth</h2>
+      <p class="intro measure">How far I've come since returning to school, and what I'm learning next. Each limitation I find in my own work becomes my next lesson.</p>
+      <div class="two-col">
+        <div>
+          <h3 style="color:var(--gulf);margin-bottom:1rem">The journey so far</h3>
+          <ol class="route">
+            <li class="done"><time>Fall 2025</time><strong>Back in the classroom</strong><span>Started the AI &amp; Data Technology program at MGCCC with IoT and Arduino prototyping</span></li>
+            <li class="done"><time>Spring 2026</time><strong>Foundations</strong><span>Python, cloud security, Excel data analysis, psychology and music appreciation</span></li>
+            <li class="done"><time>Summer 2026</time><strong>Vice President's List</strong><span>C++, Windows network administration, cloud computing and Intro to AI</span></li>
+            <li class="done"><time>Fall 2026</time><strong>Building for real users</strong><span>Machine learning, SQL, SAS, data visualization and LLM labs; built AnnalyseOS and the Cyber Defense Meetup site; passed SAS A00-215; finished Google Cybersecurity, Google AI, IBM ML and CodePath with Honors</span></li>
+            <li class="next"><time>Spring 2027</time><strong>Final semester</strong><span>NLP, computer vision and Azure, plus a supervised work placement; AAS in May</span></li>
+          </ol>
+        </div>
+        <div>
+          <h3 style="color:var(--gulf);margin-bottom:1rem">What I'm learning next</h3>
+          <ol class="grow">
+            <li><strong>Production RAG</strong><span>Move from TF-IDF to embeddings and a vector store, with real evaluation</span></li>
+            <li><strong>Evaluating LLMs</strong><span>A repeatable test set for hallucination, refusals and routing, tracked over time</span></li>
+            <li><strong>Guardrails at scale</strong><span>Replace pattern matching with a real PII detector and policy-based guardrails</span></li>
+            <li><strong>Grounded guidance</strong><span>Ground answers in approved course and certification data so nothing is invented</span></li>
+            <li><strong>Secure cloud deployment</strong><span>Deploy on Azure or AWS with managed AI services</span></li>
+            <li><strong>Security ML on real data</strong><span>Retrain my PowerShell classifier on a published, licensed dataset and report honest metrics</span></li>
+          </ol>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="roadmap" class="roadmap">
+  <section id="roadmap" class="tint">
     <div class="wrap">
       <h2>Where I'm headed in 2027</h2>
       <p class="intro measure">My certification plan, in order. Each exam comes with a hands-on lab I write up.</p>
       <ol class="route">
         <li class="done"><time>Dec 2026</time><strong>Google Cybersecurity and Google AI certificates</strong><span>Done</span></li>
-        <li class="next"><time>Dec 2026</time><strong>Microsoft data exam (Data Days)</strong><span>Fabric or Power BI, with a dashboard project</span></li>
+        <li class="next"><time>Winter 2026–27</time><strong>CodePath Applied AI Engineering and Cybersecurity</strong><span>Placement assessments, then the next courses</span></li>
         <li><time>March 2027</time><strong>CompTIA Security+</strong><span>With a SOC home lab and incident write-ups</span></li>
         <li><time>May 2027</time><strong>Cisco CCNA, and my AAS degree</strong><span>With a small-office network built in Packet Tracer</span></li>
         <li><time>June 2027</time><strong>Microsoft Azure Administrator (AZ-104)</strong><span>With a secured Azure environment</span></li>
         <li><time>Summer 2027</time><strong>ISC2 Certified in Cybersecurity and Microsoft AI-103</strong><span>With an AI agent built on retrieval and guardrails</span></li>
+        <li><time>Fall 2027</time><strong>Bachelor of Applied Science, MIS</strong><span>Mississippi University for Women, online</span></li>
       </ol>
     </div>
   </section>
@@ -265,10 +509,12 @@
     <div class="wrap">
       <h2>Skills</h2>
       <div class="skills">
-        <div><h3>AI and machine learning</h3><p>Python, scikit-learn, SHAP, LangChain, retrieval (RAG), prompt design, model evaluation</p></div>
-        <div><h3>Security</h3><p>Threat triage, SIEM concepts, incident reports, NIST mapping, OT/ICS fundamentals</p></div>
-        <div><h3>Data</h3><p>SQL, SAS, Tableau, Power BI, data cleaning and visualization</p></div>
-        <div><h3>Cloud and web</h3><p>Azure fundamentals, AWS ML foundations, HTML, CSS, JavaScript, GitHub Actions</p></div>
+        <div><h3>AI and machine learning</h3><p>Python, scikit-learn, LangChain, Ollama, Hugging Face Transformers, retrieval (RAG), vector search, SHAP, prompt design, model evaluation</p></div>
+        <div><h3>AI safety and governance</h3><p>Privacy guardrails, least privilege, human-in-the-loop design, audit logging, NIST AI RMF</p></div>
+        <div><h3>Security</h3><p>Threat triage, Splunk, KQL, SIEM correlation, incident reports, NIST RMF, Linux CLI, network security, OT/ICS fundamentals</p></div>
+        <div><h3>Data</h3><p>SQL, SAS, Excel, Power BI, Tableau, Orange, Matplotlib, data cleaning and visualization</p></div>
+        <div><h3>Cloud and infrastructure</h3><p>Microsoft Azure, AWS ML foundations, Windows network administration, Google Colab</p></div>
+        <div><h3>Web and engineering</h3><p>HTML, CSS, JavaScript, C++, Git and GitHub, GitHub Actions, pytest, accessibility</p></div>
       </div>
     </div>
   </section>
@@ -277,7 +523,7 @@
 <footer id="contact">
   <div class="wrap">
     <h2>Let's talk</h2>
-    <p>I'm looking for internships and entry-level roles in cybersecurity, AI and data, remote or on the Mississippi Gulf Coast.</p>
+    <p>I'm looking for <strong>Summer 2027 internships</strong> and entry-level roles in AI and machine learning, data analytics, cybersecurity and cloud, remote or on the Mississippi Gulf Coast. I'm also glad to hear from mentors.</p>
     <p>Email <a href="mailto:awitt@mgccc.edu">awitt@mgccc.edu</a> &nbsp;or find me on <a href="https://github.com/awitt1986">GitHub</a>.</p>
     <p class="fine">Built by Annalyse Crane. Updated December 2026.</p>
   </div>
