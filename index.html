@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annalyse Crane: AI, data and cybersecurity</title>
+<meta name="description" content="Annalyse Crane, AI & Data Technology student at Mississippi Gulf Coast Community College. Projects, certifications and the 2027 roadmap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gulf: #0f3b47;
+    --marsh: #2f6b5e;
+    --foam: #dcefe9;
+    --oyster: #f7f9f8;
+    --gold: #e0b23b;
+    --ink: #142a31;
+    --muted: #4c6168;
+    --line: #c5d8d3;
+    --display: "Bricolage Grotesque", system-ui, sans-serif;
+    --body: "Source Serif 4", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+  body { margin: 0; background: var(--oyster); color: var(--ink); font: 400 1.0625rem/1.7 var(--body); }
+  a { color: var(--marsh); text-underline-offset: 3px; }
+  a:hover { color: var(--gulf); }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+  .measure { max-width: 40rem; }
+  nav { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--oyster) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; gap: 1.5rem; align-items: center; height: 3.5rem; font: 600 .95rem var(--display); }
+  nav .me { margin-right: auto; color: var(--gulf); text-decoration: none; }
+  nav a:not(.me) { color: var(--muted); text-decoration: none; }
+  nav a:not(.me):hover { color: var(--gulf); }
+  @media (max-width: 40rem) { nav a.hide-sm { display: none; } }
+  header.hero { background: var(--gulf); color: var(--oyster); padding: 5rem 0 0; overflow: hidden; }
+  .hero h1 { font: 800 clamp(2.6rem, 7vw, 5.4rem)/0.98 var(--display); letter-spacing: -0.02em; margin: 0 0 1.5rem; max-width: 14ch; }
+  .hero p.lede { font-size: 1.25rem; line-height: 1.6; max-width: 36rem; color: var(--foam); margin: 0 0 2rem; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 3.5rem; }
+  .btn { display: inline-block; padding: .75rem 1.25rem; border-radius: 999px; font: 600 1rem var(--display); text-decoration: none; }
+  .btn.primary { background: var(--gold); color: var(--ink); }
+  .btn.primary:hover { background: #f0c55a; color: var(--ink); }
+  .btn.ghost { color: var(--oyster); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--oyster) 45%, transparent); }
+  .btn.ghost:hover { color: var(--oyster); box-shadow: inset 0 0 0 2px var(--oyster); }
+  .tide { display: block; width: 100%; height: 90px; }
+  .tide path.w1 { fill: var(--marsh); opacity: .55; }
+  .tide path.w2 { fill: var(--oyster); }
+  section { padding: 4.5rem 0; }
+  h2 { font: 800 clamp(1.8rem, 4vw, 2.6rem)/1.1 var(--display); color: var(--gulf); margin: 0 0 1rem; letter-spacing: -0.01em; }
+  h3 { font: 600 1.3rem/1.25 var(--display); margin: 0; color: var(--ink); }
+  .intro { color: var(--muted); margin: 0 0 2.5rem; }
+  .about-grid { display: grid; gap: 2.5rem; grid-template-columns: 1.4fr 1fr; align-items: start; }
+  @media (max-width: 52rem) { .about-grid { grid-template-columns: 1fr; } }
+  .facts { border-left: 4px solid var(--gold); padding: .25rem 0 .25rem 1.25rem; font-family: var(--display); }
+  .facts dt { font-weight: 600; color: var(--gulf); }
+  .facts dd { margin: 0 0 1rem; color: var(--muted); }
+  .projects { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--gulf); }
+  .project { display: grid; grid-template-columns: 1fr 13rem; gap: 1rem 2rem; padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 46rem) { .project { grid-template-columns: 1fr; } }
+  .project p { margin: .5rem 0 .75rem; max-width: 42rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0; list-style: none; }
+  .tags li { font: 400 .85rem var(--display); background: var(--foam); color: var(--gulf); padding: .15rem .6rem; border-radius: 4px; }
+  .links { font-family: var(--display); font-size: .95rem; display: flex; flex-direction: column; gap: .35rem; }
+  .status { font-weight: 600; color: var(--marsh); }
+  .status.private { color: var(--muted); font-weight: 400; }
+  .cred-cols { display: grid; gap: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .cred-cols h3 { font-size: 1.1rem; color: var(--gulf); padding-bottom: .5rem; border-bottom: 2px solid var(--gulf); margin-bottom: .75rem; }
+  .cred-cols ul { list-style: none; padding: 0; margin: 0; }
+  .cred-cols li { padding: .45rem 0; border-bottom: 1px solid var(--line); }
+  .cred-cols li small { display: block; color: var(--muted); font-family: var(--display); font-size: .85rem; }
+  .roadmap { background: var(--foam); }
+  .route { list-style: none; margin: 0; padding: 0; position: relative; }
+  .route::before { content: ""; position: absolute; left: .55rem; top: .5rem; bottom: .5rem; width: 3px; background: var(--marsh); border-radius: 2px; }
+  .route li { position: relative; padding: 0 0 1.6rem 2.5rem; }
+  .route li::before { content: ""; position: absolute; left: 0; top: .4rem; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--oyster); box-shadow: inset 0 0 0 3px var(--marsh); }
+  .route li.done::before { background: var(--marsh); }
+  .route li.next::before { background: var(--gold); box-shadow: inset 0 0 0 3px var(--gulf); }
+  .route time { font: 600 .95rem var(--display); color: var(--marsh); display: block; }
+  .route strong { font: 600 1.15rem var(--display); color: var(--ink); }
+  .route span { color: var(--muted); display: block; }
+  .skills { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+  .skills h3 { font-size: 1.05rem; color: var(--marsh); margin-bottom: .25rem; }
+  .skills p { margin: 0; color: var(--muted); }
+  footer { background: var(--gulf); color: var(--foam); padding: 3.5rem 0; font-family: var(--display); }
+  footer h2 { color: var(--oyster); }
+  footer a { color: var(--gold); }
+  footer a:hover { color: #f0c55a; }
+  footer p { max-width: 38rem; }
+  .fine { margin-top: 2.5rem; font-size: .85rem; color: color-mix(in srgb, var(--foam) 70%, transparent); }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Annalyse Crane</a>
+    <a href="#projects">Projects</a>
+    <a href="#credentials" class="hide-sm">Credentials</a>
+    <a href="#roadmap" class="hide-sm">Roadmap</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>I build AI and security tools that keep people's work from getting lost.</h1>
+    <p class="lede">I'm an AI &amp; Data Technology student at Mississippi Gulf Coast Community College, with a cybersecurity minor. I returned to college as a mother and grandmother, and I'm building a career protecting people and the systems they depend on.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="https://github.com/awitt1986">GitHub profile</a>
+    </div>
+  </div>
+  <svg class="tide" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path class="w1" d="M0 40 C 180 10, 360 70, 540 42 S 900 8, 1080 40 S 1320 70, 1440 36 L1440 90 L0 90 Z"/>
+    <path class="w2" d="M0 62 C 200 34, 380 88, 600 60 S 980 30, 1180 62 S 1380 82, 1440 58 L1440 90 L0 90 Z"/>
+  </svg>
+</header>
+
+<main>
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="measure">
+        <h2>About me</h2>
+        <p>My work sits where AI, data and security meet. I like projects that do something real: triaging suspicious commands, explaining a fraud model's decisions, or helping a student pick up where they left off after time away.</p>
+        <p>The idea behind most of what I build is <strong>AnnalyseOS</strong>, a continuity system that keeps memory and context across interruptions, so people can resume work instead of starting over. It focuses on recognition and support, not punishment.</p>
+        <p>I learn by building, and I write up everything I build, including what broke and how I fixed it.</p>
+      </div>
+      <dl class="facts">
+        <dt>School</dt><dd>Mississippi Gulf Coast Community College, AAS in AI &amp; Data Technology, May 2027</dd>
+        <dt>Focus</dt><dd>Cybersecurity, cloud security, applied AI</dd>
+        <dt>Community</dt><dd>WiCyS Google Cybersecurity Cohort, CodePath alum</dd>
+        <dt>Based in</dt><dd>Gulfport, Mississippi; open to remote work</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projects" style="padding-top:0">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="intro measure">Each project links to live work or public code where it's ready. Some repositories stay private while courses are in session; I'm happy to walk through them.</p>
+      <ul class="projects">
+        <li class="project">
+          <div>
+            <h3>AnnalyseOS for MGCCC students</h3>
+            <p>A private, local AI continuity assistant that combines my machine learning, SQL, data visualization, LLM lab, security and web work into one tool for students.</p>
+            <ul class="tags"><li>Python</li><li>LLMs</li><li>RAG</li><li>Data</li></ul>
+          </div>
+          <div class="links"><span class="status">Public code</span><a href="https://github.com/awitt1986/annalyseos-mgccc">View repository</a></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>Cyber Defense Meetup website</h3>
+            <p>An event site for a beginner-friendly cybersecurity meetup, built in CodePath's Intro to Web Development. Semantic HTML, a responsive layout, dark mode, reduce-motion support, and RSVP validation that flags bad input before it goes through.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Accessibility</li></ul>
+          </div>
+          <div class="links"><span class="status">Live</span><a href="https://falling-indigo-watch-340.vscodeedu.app">Visit the site</a><a href="https://vscodeedu.com/4b0W8W0fIYyj3RsUuo9f">View the code</a></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>LLM vs. classic ML for PowerShell triage</h3>
+            <p>A defensive AI experiment: can a zero-shot language model sort malicious from benign PowerShell command lines as well as a classical machine learning baseline?</p>
+            <ul class="tags"><li>Python</li><li>Security</li><li>Machine learning</li><li>LLM evaluation</li></ul>
+          </div>
+          <div class="links"><span class="status private">Code on request</span></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>Fraud alert triage engine</h3>
+            <p>A fraud detection model with SHAP explanations of each decision and a Power BI view, so an analyst can see why a transaction was flagged.</p>
+            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>SHAP</li><li>Power BI</li></ul>
+          </div>
+          <div class="links"><span class="status private">Code on request</span></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>Security persona toolkit</h3>
+            <p>Reusable analyst personas for threat hunting, incident response, detection engineering and cross-SIEM correlation across Splunk and Azure Data Explorer.</p>
+            <ul class="tags"><li>SIEM</li><li>Incident response</li><li>Prompt design</li></ul>
+          </div>
+          <div class="links"><span class="status private">Code on request</span></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>Security case studies</h3>
+            <p>Written case studies on defense in depth for manufacturing control systems, risk scoring, asset classification and NIST compliance mapping.</p>
+            <ul class="tags"><li>ICS / OT</li><li>Risk</li><li>NIST</li></ul>
+          </div>
+          <div class="links"><span class="status">Public</span><a href="https://github.com/awitt902-sudo/security-case-studies">Read the case studies</a></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>Study assistant over my own notes</h3>
+            <p>A small retrieval app that answers questions only from my certification study wiki and cites the notes it used. It refuses when my notes don't cover a question. Tested, with automated checks on every change.</p>
+            <ul class="tags"><li>Python</li><li>RAG</li><li>Guardrails</li><li>GitHub Actions</li></ul>
+          </div>
+          <div class="links"><span class="status private">Code on request</span></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>MAIN AI lab series</h3>
+            <p>Hands-on labs with Mississippi AI Network: a LangChain chat app, guardrails, an LLM-built wiki and vector search retrieval.</p>
+            <ul class="tags"><li>LangChain</li><li>Vector search</li><li>Colab</li></ul>
+          </div>
+          <div class="links"><span class="status private">Coursework</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="credentials" style="padding-top:0">
+    <div class="wrap">
+      <h2>Credentials</h2>
+      <p class="intro measure">Exams I've passed, certificates I've earned, and badges along the way.</p>
+      <div class="cred-cols">
+        <div>
+          <h3>Certification exams</h3>
+          <ul>
+            <li>Microsoft Azure Fundamentals (AZ-900)</li>
+            <li>Microsoft Azure AI Fundamentals (AI-900)</li>
+            <li>PCEP Certified Entry-Level Python Programmer</li>
+            <li>SAS 9.4 Programming Fundamentals (A00-215)<small>Passed Nov 2026</small></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Professional certificates</h3>
+          <ul>
+            <li>Google Cybersecurity<small>Dec 2026</small></li>
+            <li>Google AI<small>Dec 2026</small></li>
+            <li>IBM Machine Learning with Python<small>Nov 2026</small></li>
+            <li>CodePath Intro to Web Development, with Honors<small>Fall 2026</small></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Badges and courses</h3>
+          <ul>
+            <li>AWS Academy Graduate: Machine Learning Foundations</li>
+            <li>Anthropic Academy: Claude 101</li>
+            <li>Anthropic Academy: AI Fluency</li>
+            <li>Just Hacking Training: AI Cyber Defense Ops</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap" class="roadmap">
+    <div class="wrap">
+      <h2>Where I'm headed in 2027</h2>
+      <p class="intro measure">My certification plan, in order. Each exam comes with a hands-on lab I write up.</p>
+      <ol class="route">
+        <li class="done"><time>Dec 2026</time><strong>Google Cybersecurity and Google AI certificates</strong><span>Done</span></li>
+        <li class="next"><time>Dec 2026</time><strong>Microsoft data exam (Data Days)</strong><span>Fabric or Power BI, with a dashboard project</span></li>
+        <li><time>March 2027</time><strong>CompTIA Security+</strong><span>With a SOC home lab and incident write-ups</span></li>
+        <li><time>May 2027</time><strong>Cisco CCNA, and my AAS degree</strong><span>With a small-office network built in Packet Tracer</span></li>
+        <li><time>June 2027</time><strong>Microsoft Azure Administrator (AZ-104)</strong><span>With a secured Azure environment</span></li>
+        <li><time>Summer 2027</time><strong>ISC2 Certified in Cybersecurity and Microsoft AI-103</strong><span>With an AI agent built on retrieval and guardrails</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>AI and machine learning</h3><p>Python, scikit-learn, SHAP, LangChain, retrieval (RAG), prompt design, model evaluation</p></div>
+        <div><h3>Security</h3><p>Threat triage, SIEM concepts, incident reports, NIST mapping, OT/ICS fundamentals</p></div>
+        <div><h3>Data</h3><p>SQL, SAS, Tableau, Power BI, data cleaning and visualization</p></div>
+        <div><h3>Cloud and web</h3><p>Azure fundamentals, AWS ML foundations, HTML, CSS, JavaScript, GitHub Actions</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>I'm looking for internships and entry-level roles in cybersecurity, AI and data, remote or on the Mississippi Gulf Coast.</p>
+    <p>Email <a href="mailto:awitt@mgccc.edu">awitt@mgccc.edu</a> &nbsp;or find me on <a href="https://github.com/awitt1986">GitHub</a>.</p>
+    <p class="fine">Built by Annalyse Crane. Updated December 2026.</p>
+  </div>
+</footer>
+
+</body>
+</html>

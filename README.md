@@ -1,2 +1,5 @@
 # awitt1986.github.io
-Annalyse Crane's portfolio: AI, data and cybersecurity projects, credentials and 2027 roadmap
+
+My portfolio site: https://awitt1986.github.io
+
+One self-contained page (`index.html`). To add a project, copy one `<li class="project">` block in the Projects section and edit it. Only link repositories that are public.
