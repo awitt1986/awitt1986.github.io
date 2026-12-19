@@ -182,9 +182,9 @@
     </div>
     <ul class="stats" aria-label="At a glance">
       <li><b>3.61</b><span>MGCCC GPA</span></li>
-      <li><b>4</b><span>certification exams passed</span></li>
+      <li><b>3</b><span>certification exams passed</span></li>
       <li><b>10+</b><span>certificates and badges</span></li>
-      <li><b>55</b><span>automated tests passing in AnnalyseOS</span></li>
+      <li><b>176</b><span>automated tests passing in AnnalyseOS</span></li>
       <li><b>May 2027</b><span>AAS graduation</span></li>
     </ul>
   </div>
@@ -275,17 +275,33 @@
         <li class="project">
           <div>
             <h3>AnnalyseOS for MGCCC students</h3>
-            <p>A private, local AI assistant that helps a community college student catch up after time away, plan a pathway, write clear handoffs and triage security alerts. Every feature comes from a notebook, lab or project I built in class.</p>
+            <p>A continuity system I started designing in September 2026, before it was ever a class project. It's a private, local AI assistant that helps a community college student pick up where they left off after illness, work or family pulls them away. It recognizes what they've already done, shows only what changed, and gives one clear next step. Every feature comes from a notebook, lab or project I built in class.</p>
             <ul class="points">
-              <li>Seven modules, including a catch-up coach, grounded portfolio Q&amp;A that refuses when it has no facts, and a PowerShell triage module with analyst personas</li>
-              <li>Smart Router (TF-IDF + logistic regression): <strong>71.7%</strong> accuracy in 5-fold cross-validation across 5 classes (chance is 20%)</li>
-              <li>Privacy Guard blocks sensitive data before it reaches the model; the model runs locally (Llama 3.2 3B via Ollama)</li>
-              <li><strong>55 automated tests</strong> passing, including regression tests for bugs I found and fixed</li>
-              <li>Governance controls map: least privilege, human-in-the-loop, audit log without message text</li>
+              <li><strong>Welcome back + Smart Next-Action Engine:</strong> "What changed while I was away?" lists what's still done first, then new, changed and needs-attention items, and says what it can't see. The engine then picks <em>one</em> next step and explains why: blockers first, an unknown due date never creates urgency, finished work is never next. Plain Python and SQLite with an append-only event log, so every answer traces to a recorded fact</li>
+              <li><strong>Adaptive Learning Engine:</strong> rules R1–R9 plus an online Beta-Bernoulli risk model that learns each student's patterns. Replayed on my own semester, the heavy-week rule warned before 4 weeks, and 77% of my missed work fell in or right after those weeks. Anything with real consequences waits for a person's approval; it never scores a student</li>
+              <li><strong>Instructor Load Guard and Supporter Role:</strong> teacher-side digests and grading packets so support doesn't add to an instructor's load, and one engine that swaps between a teacher for students and a caregiver for people living with memory loss</li>
+              <li><strong>Waypoint, grounded:</strong> answers certification questions only from an approved list and says "I'm not aware of that one" instead of inventing a certification</li>
+              <li><strong>Privacy Guard v2 with NVIDIA NeMo Guardrails:</strong> input and output rails plus a prompt-injection screen. On a held-out test set, F1 rose from <strong>63%</strong> to <strong>90%</strong></li>
+              <li>Smart Router (TF-IDF + logistic regression): <strong>71.7%</strong> accuracy in 5-fold cross-validation across 5 classes (chance is 20%); the model runs locally (Llama 3.2 3B via Ollama)</li>
+              <li><strong>176 automated tests</strong> in CI, including regression tests for bugs I found and fixed; governance controls map (least privilege, human-in-the-loop, audit log without message text)</li>
             </ul>
-            <ul class="tags"><li>Python</li><li>LangChain</li><li>Ollama</li><li>RAG</li><li>scikit-learn</li><li>SQLite</li><li>Gradio</li><li>pytest</li></ul>
+            <ul class="tags"><li>Python</li><li>LangChain</li><li>Ollama</li><li>NeMo Guardrails</li><li>RAG</li><li>scikit-learn</li><li>SQLite</li><li>Gradio</li><li>pytest</li><li>GitHub Actions</li></ul>
           </div>
-          <div class="links"><span class="status">Public code</span><a href="https://github.com/awitt1986/annalyseos-mgccc">View repository</a><a href="https://colab.research.google.com/drive/1pDwS252EdNvnSjHQNidqawn9wNeUpUgN">Run it in Colab</a></div>
+          <div class="links"><span class="status">Public code</span><a href="https://github.com/awitt1986/annalyseos-mgccc">View repository</a><a href="https://colab.research.google.com/drive/1pDwS252EdNvnSjHQNidqawn9wNeUpUgN">Run it in Colab</a><a href="https://colab.research.google.com/github/awitt1986/annalyseos-mgccc/blob/main/notebooks/AnnalyseOS_Welcome_Back_Demo.ipynb">Welcome back demo</a></div>
+        </li>
+        <li class="project">
+          <div>
+            <h3>SOC AI agents</h3>
+            <p>A multi-agent Security Operations Center that triages alerts, analyzes phishing, fact-checks threat intel and answers staff social-engineering questions, with a human in control of every action that matters. Built while completing MAIN's <em>AI in Cybersecurity</em> course. All sample data is fictional.</p>
+            <ul class="points">
+              <li>Four ReAct agents (think → act → observe) plus a non-LLM verifier that catches invented IPs, fake CVEs and false "it's in CISA KEV" claims</li>
+              <li>Response gate: allow-listed actions with risk tiers and an undo; low-risk steps run automatically, medium and high risk wait for a person; dry-run by default</li>
+              <li>Prompt-injection defense, including obfuscated look-alike text; red-team harness resisted <strong>12/12</strong> adversarial and backdoor probes with the offline reasoner</li>
+              <li>MITRE ATT&amp;CK and NIST CSF enrichment, risk = likelihood × impact, OWASP LLM Top 10 mapping, NIST AI RMF docs, an AI Bill of Materials and an integrity manifest; 40 offline tests</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>LangChain</li><li>Ollama</li><li>MITRE ATT&amp;CK</li><li>NIST CSF</li><li>OWASP LLM Top 10</li><li>Red teaming</li></ul>
+          </div>
+          <div class="links"><span class="status private">Code on request</span></div>
         </li>
         <li class="project">
           <div>
@@ -311,8 +327,8 @@
         <li class="project">
           <div>
             <h3>Fraud alert triage engine</h3>
-            <p>Ranks transactions by fraud risk, sorts them into work queues and explains every alert in plain language, with SHAP explanations and governance aligned to the NIST AI Risk Management Framework.</p>
-            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>SHAP</li><li>Power BI</li><li>NIST AI RMF</li></ul>
+            <p>Ranks transactions by fraud risk, sorts them into four work queues (investigate now, review today, monitor, auto-clear) and gives every alert its top three plain-language reasons. A logistic regression baseline beat a gradient boosting challenger on PR-AUC (0.594 vs 0.493) on synthetic data, so the simpler model scores the queue. Streamlit dashboard and 14 tests; SHAP explanations and a real PaySim run are next.</p>
+            <ul class="tags"><li>Python</li><li>scikit-learn</li><li>PR-AUC</li><li>Streamlit</li><li>Explainability</li></ul>
           </div>
           <div class="links"><span class="status private">Code on request</span></div>
         </li>
@@ -330,7 +346,7 @@
             <p>Written case studies on defense in depth for manufacturing control systems, risk scoring, asset classification and NIST compliance mapping.</p>
             <ul class="tags"><li>ICS / OT</li><li>Risk</li><li>NIST</li></ul>
           </div>
-          <div class="links"><span class="status">Public</span><a href="https://github.com/awitt902-sudo/security-case-studies">Read the case studies</a></div>
+          <div class="links"><span class="status private">Write-ups in progress</span></div>
         </li>
         <li class="project">
           <div>
@@ -364,6 +380,7 @@
       <p class="intro measure">The Colab notebooks behind my labs and projects. Open one to see the code, the outputs and my notes on what I found.</p>
       <div class="nb-grid">
         <article class="nb"><small>Project</small><h3>AnnalyseOS, full build</h3><p>Self-contained notebook that installs and launches the whole assistant on a free GPU.</p><a href="https://colab.research.google.com/drive/1pDwS252EdNvnSjHQNidqawn9wNeUpUgN">Open in Colab ↗</a></article>
+        <article class="nb"><small>Project</small><h3>AnnalyseOS: Welcome back demo</h3><p>"What changed while I was away?" and the Next-Action Engine on a synthetic student who was out 11 days. No GPU needed.</p><a href="https://colab.research.google.com/github/awitt1986/annalyseos-mgccc/blob/main/notebooks/AnnalyseOS_Welcome_Back_Demo.ipynb">Open in Colab ↗</a></article>
         <article class="nb"><small>Project</small><h3>AnnalyseOS MGCCC assistant</h3><p>The student-facing version with catch-up planning, grounded answers and the privacy guard.</p><a href="https://colab.research.google.com/drive/1-Az7EKsp8PNrLPlsmjOdIMm4AOkk1Fo2">Open in Colab ↗</a></article>
         <article class="nb"><small>MAIN lab 4</small><h3>Vector RAG</h3><p>Retrieval-augmented generation with embeddings and vector search over documents.</p><a href="https://colab.research.google.com/drive/1m0IOPk2EpcK5mRdHtwLQW4_c4ozqdY4M">Open in Colab ↗</a></article>
         <article class="nb"><small>MAIN lab 3</small><h3>LLM-built wiki</h3><p>A knowledge base written and organized with a large language model.</p><a href="https://colab.research.google.com/drive/1KjIEFm52E2AZ47UGMv6WCsoSrZa0g2ei">Open in Colab ↗</a></article>
@@ -418,14 +435,13 @@
   <section id="credentials" class="tint">
     <div class="wrap">
       <h2>Credentials</h2>
-      <p class="intro measure">Exams I've passed, certificates I've earned, and badges along the way.</p>
+      <p class="intro measure">Exams I've passed, certificates I've earned, badges along the way, and what I'm working on now.</p>
       <div class="cred-cols">
         <div>
           <h3>Certification exams</h3>
           <ul>
             <li>Microsoft Azure Fundamentals (AZ-900)</li>
             <li>Microsoft Azure AI Fundamentals (AI-900)</li>
-            <li>PCEP Certified Entry-Level Python Programmer</li>
             <li>SAS 9.4 Programming Fundamentals (A00-215)<small>Passed Nov 2026</small></li>
           </ul>
         </div>
@@ -445,15 +461,23 @@
             <li>Anthropic Academy: Claude 101<small>Dec 2026</small></li>
             <li>AWS Academy Graduate: Machine Learning Foundations</li>
             <li>Just Hacking Training: AI Cyber Defense Ops</li>
+            <li>Just Hacking Training: Script-Based Malware Analysis<small>WiCyS</small></li>
+            <li>Just Hacking Training: DevOps</li>
             <li>Microsoft Excel 365<small>Apr 2026</small></li>
             <li>Google: Accelerate Your Job Search with AI<small>Coursera</small></li>
           </ul>
         </div>
       </div>
       <div class="community">
+        <h3>In progress</h3>
+        <ul class="tags">
+          <li>CompTIA Security+ (spring 2027)</li><li>Cisco CCNA pathway</li><li>Cisco Junior Cybersecurity Analyst</li><li>Cisco Ethical Hacker</li><li>Cisco Network Technician</li><li>PCEP Python (retake)</li><li>Microsoft AI engineer path</li>
+        </ul>
+      </div>
+      <div class="community">
         <h3>Communities and programs</h3>
         <ul class="tags">
-          <li>Women in CyberSecurity (WiCyS)</li><li>CodePath</li><li>Just Hacking Training: Defense Ops and Malware Analysis</li><li>Mississippi AI Network (MAIN) labs</li><li>Kaggle</li><li>Rewriting the Code</li><li>Google Developer Program</li>
+          <li>Women in CyberSecurity (WiCyS)</li><li>CodePath</li><li>Just Hacking Training: Defense Ops, Malware Analysis and DevOps</li><li>Mississippi AI Network (MAIN) labs</li><li>Kaggle</li><li>Rewriting the Code</li><li>Google Developer Program</li>
         </ul>
       </div>
     </div>
@@ -470,7 +494,7 @@
             <li class="done"><time>Fall 2025</time><strong>Back in the classroom</strong><span>Started the AI &amp; Data Technology program at MGCCC with IoT and Arduino prototyping</span></li>
             <li class="done"><time>Spring 2026</time><strong>Foundations</strong><span>Python, cloud security, Excel data analysis, psychology and music appreciation</span></li>
             <li class="done"><time>Summer 2026</time><strong>Vice President's List</strong><span>C++, Windows network administration, cloud computing and Intro to AI</span></li>
-            <li class="done"><time>Fall 2026</time><strong>Building for real users</strong><span>Machine learning, SQL, SAS, data visualization and LLM labs; built AnnalyseOS and the Cyber Defense Meetup site; passed SAS A00-215; finished Google Cybersecurity, Google AI, IBM ML and CodePath with Honors</span></li>
+            <li class="done"><time>Fall 2026</time><strong>Building for real users</strong><span>Machine learning, SQL, SAS, data visualization and LLM labs; built AnnalyseOS, SOC AI agents and the Cyber Defense Meetup site; passed SAS A00-215; finished Google Cybersecurity, Google AI, IBM ML, CodePath with Honors and three Just Hacking Training courses</span></li>
             <li class="next"><time>Spring 2027</time><strong>Final semester</strong><span>NLP, computer vision and Azure, plus a supervised work placement; AAS in May</span></li>
           </ol>
         </div>
@@ -480,9 +504,10 @@
             <li><strong>Production RAG</strong><span>Move from TF-IDF to embeddings and a vector store, with real evaluation</span></li>
             <li><strong>Evaluating LLMs</strong><span>A repeatable test set for hallucination, refusals and routing, tracked over time</span></li>
             <li><strong>Guardrails at scale</strong><span>Replace pattern matching with a real PII detector and policy-based guardrails</span></li>
-            <li><strong>Grounded guidance</strong><span>Ground answers in approved course and certification data so nothing is invented</span></li>
+            <li><strong>Grounded guidance</strong><span>Done for certifications; next, approved course and transfer data the same way</span></li>
             <li><strong>Secure cloud deployment</strong><span>Deploy on Azure or AWS with managed AI services</span></li>
             <li><strong>Security ML on real data</strong><span>Retrain my PowerShell classifier on a published, licensed dataset and report honest metrics</span></li>
+            <li><strong>Self-updating threat detection</strong><span>Agents that watch CISA KEV and MITRE ATT&amp;CK for new threats, draft and test new detections, and wait for my approval before anything changes</span></li>
           </ol>
         </div>
       </div>
@@ -511,7 +536,7 @@
       <div class="skills">
         <div><h3>AI and machine learning</h3><p>Python, scikit-learn, LangChain, Ollama, Hugging Face Transformers, retrieval (RAG), vector search, SHAP, prompt design, model evaluation</p></div>
         <div><h3>AI safety and governance</h3><p>Privacy guardrails, least privilege, human-in-the-loop design, audit logging, NIST AI RMF</p></div>
-        <div><h3>Security</h3><p>Threat triage, Splunk, KQL, SIEM correlation, incident reports, NIST RMF, Linux CLI, network security, OT/ICS fundamentals</p></div>
+        <div><h3>Security</h3><p>Multi-agent SOC automation, malware analysis, MITRE ATT&amp;CK, threat triage, Splunk, KQL, SIEM correlation, incident reports, NIST RMF, Linux CLI, network security, OT/ICS fundamentals</p></div>
         <div><h3>Data</h3><p>SQL, SAS, Excel, Power BI, Tableau, Orange, Matplotlib, data cleaning and visualization</p></div>
         <div><h3>Cloud and infrastructure</h3><p>Microsoft Azure, AWS ML foundations, Windows network administration, Google Colab</p></div>
         <div><h3>Web and engineering</h3><p>HTML, CSS, JavaScript, C++, Git and GitHub, GitHub Actions, pytest, accessibility</p></div>
